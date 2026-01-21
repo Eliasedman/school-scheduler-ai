@@ -1,0 +1,1 @@
+"""Scout bot MVP package."""
